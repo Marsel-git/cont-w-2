@@ -1,0 +1,13 @@
+{% extends 'base.html' %}
+
+{% block content %}
+<h2>Контакты</h2>
+{% if company %}
+    <p>Телефон: {{ company.phone }}</p>
+    <p>Email: {{ company.email }}</p>
+    <p>Адрес: {{ company.address }}</p>
+    <p>Соцсети: {{ company.social_links }}</p>
+{% else %}
+    <p>Информация о контактах пока недоступна.</p>
+{% endif %}
+{% endblock %}

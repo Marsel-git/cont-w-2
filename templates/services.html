@@ -1,0 +1,16 @@
+{% extends 'base.html' %}
+
+{% block content %}
+<h2>Услуги</h2>
+{% if services.exists %}
+    {% for service in services %}
+        <div>
+            <h3>{{ service.title }}</h3>
+            <p>{{ service.description }}</p>
+            <p>Цена: {{ service.price }} сом</p>
+        </div>
+    {% endfor %}
+{% else %}
+    <p>Список услуг пока пуст.</p>
+{% endif %}
+{% endblock %}

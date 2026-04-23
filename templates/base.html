@@ -1,0 +1,28 @@
+{% load static %}
+<!DOCTYPE html>
+<html>
+<head>
+    <title>{% block title %}DigitalHub{% endblock %}</title>
+    <link rel="stylesheet" href="{% static 'style.css' %}">
+</head>
+<body>
+
+<header>
+    <h1>DigitalHub</h1>
+    <nav>
+        <a href="/">Главная</a>
+        <a href="/about/">О проекте</a>
+        <a href="/services/">Услуги</a>
+        <a href="/contacts/">Контакты</a>
+    </nav>
+</header>
+
+{% block content %}
+{% endblock %}
+
+<footer>
+    <p>© 2026 DigitalHub</p>
+</footer>
+
+</body>
+</html>

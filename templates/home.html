@@ -1,0 +1,23 @@
+{% extends 'base.html' %}
+
+{% block content %}
+{% if company %}
+    <h2>{{ company.name }}</h2>
+    <p>{{ company.description }}</p>
+{% else %}
+    <p>Информация о компании пока недоступна.</p>
+{% endif %}
+
+<h3>Наши услуги:</h3>
+{% if services.exists %}
+    {% for service in services %}
+        <div>
+            <h4>{{ service.title }}</h4>
+            <p>{{ service.description }}</p>
+            <p>{{ service.price }} сом</p>
+        </div>
+    {% endfor %}
+{% else %}
+    <p>Пока нет доступных услуг.</p>
+{% endif %}
+{% endblock %}
